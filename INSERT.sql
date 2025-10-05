@@ -20,7 +20,7 @@ INSERT INTO eps (nombre, telefono) VALUES
 ('Nueva EPS', '5556789');
 
 -- Insertar usuarios
-INSERT INTO usuario (id, nombre, email, municipio_id, eps_id) VALUES
-(1, 'Ana Pérez', 'ana@mail.com', 1, 1),
-(2, 'Carlos Ruiz', 'carlos@mail.com', 2, 1),
-(3, 'Laura Gómez', 'laura@mail.com', 3, 2);
+INSERT INTO usuario (nombre, email, municipio_id, eps_id) VALUES
+('Ana Pérez', 'ana@mail.com', 1, 1),
+('Carlos Ruiz', 'carlos@mail.com', 2, 1),
+('Laura Gómez', 'laura@mail.com', 3, 2);
